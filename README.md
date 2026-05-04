@@ -1,4 +1,4 @@
-# multiCourseAnnounce
+# multiAnnounce
 An extension to make multiple announcements, but have it send to many courses each term. 
 
 ## Description
